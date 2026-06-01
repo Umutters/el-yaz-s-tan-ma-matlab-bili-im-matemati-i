@@ -13,12 +13,14 @@ Bu proje, MATLAB R2025b ortamında el yazısı rakamları (0-9) yüksek doğrulu
 Model eğitimi Erken Durdurma (Early Stopping) mekanizmasıyla optimize edilmiş ve aşırı öğrenme (overfitting) engellenmiştir.
 
 ### performangs grafiği (Confusion Matrix)
-`![Confusion Matrix](doc/performance.png)`
-
+<p align="center">
+  <img src="doc/performance.png" width="600" alt="Performance Plot">
+</p>
 ### ROC Eğrisi
 *Buraya arayüzden aldığın ROC görselini ekleyebilirsin*
-`![ROC Curve](doc/roc_curve.png)`
-
+<p align="center">
+  <img src="doc/roc-curve.png" width="600" alt="ROC Curve">
+</p>
 ## 💻 Nasıl Çalıştırılır?
 1. MATLAB'i açın.
 2. `src/train_nn.m` dosyasını çalıştırın.
